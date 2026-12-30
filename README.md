@@ -9,7 +9,7 @@
 
 | column | value |
 |---|---|
-| `name` | Hidaya |
+| `name` | daya |
 | `course` | BS Information Technology, Database Systems |
 | `school` | Mindanao State University – Main Campus |
 | `graduating` | 2027 |
