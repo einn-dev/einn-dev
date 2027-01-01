@@ -1,20 +1,20 @@
 <p align="center"><img src="header.svg" alt="Hidaya, BSIT Database Systems student" width="100%"></p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Database+Systems+student;Turning+ideas+into+working+systems;One+commit+at+a+time+%F0%9F%92%9C" alt="Typing intro">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Database+Systems+student;Turning+ideas+into+working+systems;One+commit+at+a+time+%E2%AD%90" alt="Typing intro">
 </p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=einn-dev&label=Profile+views&color=7c3aed&style=for-the-badge" alt="Profile views"></p>
 
-### 💜 About me
+### ⭐ About me
 
 | column | value |
 |---|---|
-| `name` | daya |
+| `name` | Hidaya |
 | `course` | BS Information Technology, Database Systems |
 | `school` | Mindanao State University – Main Campus |
 | `graduating` | 2027 |
 
-### 💙 Featured project
+### 🌟 Featured project
 
 > **AYON** · Web-Based Integrated Research Services Management System
 > Role-based access, a multi-stage proposal approval workflow, and a research repository.
